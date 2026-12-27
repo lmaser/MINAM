@@ -1,12 +1,12 @@
-# MINAM MOD
+# MINAM Manager
 
-**NUX MINI STUDIO NAM PLAYER** · T11 · Windows x64 · by NMSTR
+**NUX MINI STUDIO NAM PLAYER** · 1.2.2 stable · T11 · Windows x64 · by NMSTR
 
 Play one mono Neural Amp Modeler A2-Lite model or WAV cabinet IR at a time on a NUX Mini Studio NSS-3. Edit 19 slots over USB and preview changes before saving.
 
-[Download the Windows package](dist/MINAM-MOD-1.2.2-T11-win64.zip) · [Installation and controls](GUIDE.md) · [Checksums](SHA256SUMS.txt) · [Credits](CREDITS.md)
+[Download the Windows package](dist/MINAM-Manager-1.2.2-T11-win64.zip) · [Installation and controls](GUIDE.md) · [Checksums](SHA256SUMS.txt) · [Credits](CREDITS.md)
 
-![MINAM MOD editor showing fictional slot names](images/minam-mod.png)
+![MINAM Manager editor showing fictional slot names](images/minam-manager.png)
 
 *Illustration with fictional names. Bring your own models and cabinet IRs. All 19 slots start empty.*
 
@@ -24,7 +24,7 @@ C4–C8 select global calibration settings. Tap the footswitch for bypass. Hold 
 
 ## Before installing
 
-This is an experimental, free community release. Installation overwrites the pedal’s presets and settings. A failed update can leave the pedal unusable. Recovery requires a working USB bootloader and your own original 2.8 firmware. Read the [compatibility checks](GUIDE.md) first.
+This is an unofficial firmware modification. Installation overwrites the pedal’s presets and settings. A failed update can leave the pedal unusable. Recovery requires a working USB bootloader and your own original 2.8 firmware. Read the [compatibility checks](GUIDE.md) first.
 
 The public installer builds the image locally from your verified NUX 2.8 file. It accepts only the DFU identity tested for this build. Compatibility with other production runs is unknown. The editor works offline without a connected pedal.
 
@@ -32,7 +32,7 @@ The public installer builds the image locally from your verified NUX 2.8 file. I
 
 - On one physical NSS-3, T11 booted in UNITY and played all 19 populated slots through USB Live with no reported audio processing errors. Both controls reached their maximum reading.
 - The capture-free starter bank was tested in ARM emulation, including a C3 write, reboot, restore and second reboot. The public installer was tested offline. This starter bank has not been flashed to the test pedal.
-- Analog sound quality and the full physical travel of both controls still need listening and hardware checks.
+- The player confirmed normal playback at the default settings on the test pedal. Full physical knob travel was not measured. The renamed editor and installer passed offline tests.
 
 ## Project
 

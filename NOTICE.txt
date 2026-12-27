@@ -1,4 +1,4 @@
-MINAM MOD by NMSTR. Free community distribution.
+MINAM Manager by NMSTR. Free community distribution.
 The upstream notices below also describe test assets that are absent from this package.
 
 MIT License

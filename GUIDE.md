@@ -1,11 +1,11 @@
-# MINAM MOD 1.2.2  /  T11  /  Windows x64
+# MINAM Manager 1.2.2  /  T11  /  Windows x64
 
 Compatibility
 -------------
 
 Only for the NUX Mini Studio NSS-3. Use a short writable folder on C and keep the extracted files together. Do not run the programs from inside the ZIP.
 
-For editing projects offline, open MINAM MOD.exe. Installation is optional.
+For editing projects offline, open MINAM Manager.exe. Installation is optional.
 
 Flashing erases presets and settings. Save your original files and projects first. Use stable power and mute downstream equipment. Connect only one NSS-3. Never interrupt a transfer. A working USB bootloader is required for recovery.
 
@@ -28,7 +28,7 @@ Installation
 1. Open MINAM USB.exe. Choose MINAM T11 and click Check USB.
 2. Confirm replacement and start the installation. Keep power and USB connected until the transfer is complete.
 3. Unplug both cables for 10 seconds. Connect 9 V without holding the switch, then connect USB. Keep the monitor muted.
-4. Open MINAM MOD.exe and connect USB. Check UNITY. The public bank shows Empty for all 19 slots. Each empty slot passes an attenuated flat signal at about -12 dB. Bypass can be louder.
+4. Open MINAM Manager.exe and connect USB. Check UNITY. The public bank shows Empty for all 19 slots. Each empty slot passes an attenuated flat signal at about -12 dB. Bypass can be louder.
 
 Load a sound
 ------------
