@@ -33,6 +33,8 @@ Installation
 Load a sound
 ------------
 
+BANK A and BANK B each have eight free slots. All 19 slots accept compatible NAM models or WAV cabinet IRs. The type appears on each row.
+
 1. Select a slot. Drop a .nam, .namb or .wav file on it, or use Load file. Use mono A2-Lite at 48 kHz. Cabinet WAV files are mixed to mono and converted to 1,024 taps at 48 kHz.
 2. Use Auto level for that sound or adjust IN and OUT manually. Click Live to preview. Raise the monitor slowly. End Live returns to the physical selector.
 3. Save as stores a local project with the names and audio data. Double-click a name or press F2 to rename. Drag to swap. Names stay in your project.

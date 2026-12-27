@@ -10,7 +10,9 @@ Play one mono Neural Amp Modeler A2-Lite model or WAV cabinet IR at a time on a 
 
 *Illustration with fictional names. Bring your own models and cabinet IRs. All 19 slots start empty.*
 
-## Where it fits
+## Bank layout
+
+BANK A and BANK B each have eight free slots. All 19 slots accept compatible NAM models or WAV cabinet IRs. The type appears on each row.
 
 | Bank | Slots | Suggested use |
 | --- | --- | --- |
