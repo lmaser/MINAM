@@ -4,7 +4,7 @@
 
 Play one mono Neural Amp Modeler (NAM) A2-Lite model or WAV cabinet IR at a time on the NUX Mini Studio NSS-3. Edit banks offline or preview changes on the pedal over USB.
 
-**[Download MINAM Manager 1.3.0 for Windows x64 (ZIP)](https://github.com/lmaser/MINAM/releases/download/v1.3.0/MINAM-Manager-1.3.0-T12-win64.zip)** · [Installation guide](GUIDE.md) · [Checksums](SHA256SUMS.txt)
+**[Download MINAM Manager 1.3.0 for Windows x64 (ZIP)](https://github.com/lmaser/MINAM/releases/download/v1.3.0/MINAM-Manager-1.3.0-T12-win64.zip)** · [Installation guide](GUIDE.md) · [Release notes and ZIP checksum](https://github.com/lmaser/MINAM/releases/tag/v1.3.0)
 
 ## Before installing
 
@@ -31,4 +31,4 @@ On one NSS-3, T12 booted in UNITY and previewed all 19 populated slots over USB.
 
 The installer passed offline checks. Bypass and knob response passed ARM emulation. Testing of the empty bank was limited to emulation. The room effect has not been evaluated by ear.
 
-MINAM is a free, noncommercial project independent of NUX, Zoom and the upstream developers. [Credits](CREDITS.md) · [Third-party notices](NOTICE.txt)
+MINAM is a free, noncommercial project independent of NUX, Zoom and the upstream developers. [Credits](CREDITS.md) · [Third-party notices](NOTICE.txt) · [Repository checksums](SHA256SUMS.txt)

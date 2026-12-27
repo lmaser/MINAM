@@ -1,4 +1,4 @@
-# Public binary distribution. Keep working files outside this repository.
+# Publish binaries through GitHub Releases.
 *
 !/.gitignore
 !/README.md
@@ -9,5 +9,3 @@
 !/images/
 !/images/minam-manager.png
 !/images/credits.png
-!/dist/
-!/dist/MINAM-Manager-1.3.0-T12-win64.zip
