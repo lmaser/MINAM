@@ -1,0 +1,13 @@
+# Public binary distribution. Keep working files outside this repository.
+*
+!/.gitignore
+!/README.md
+!/GUIDE.md
+!/CREDITS.md
+!/NOTICE.txt
+!/SHA256SUMS.txt
+!/images/
+!/images/minam-mod.png
+!/images/credits.png
+!/dist/
+!/dist/MINAM-MOD-1.2.2-T11-win64.zip
