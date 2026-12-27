@@ -1,4 +1,4 @@
-# MINAM Manager 1.2.2  /  T11  /  Windows x64
+# MINAM Manager 1.3.0  /  T12  /  Windows x64
 
 Compatibility
 -------------
@@ -25,10 +25,10 @@ Before flashing
 Installation
 ------------
 
-1. Open MINAM USB.exe. Choose MINAM T11 and click Check USB.
+1. Open MINAM USB.exe. Choose MINAM T12 and click Check USB.
 2. Confirm replacement and start the installation. Keep power and USB connected until the transfer is complete.
 3. Unplug both cables for 10 seconds. Connect 9 V without holding the switch, then connect USB. Keep the monitor muted.
-4. Open MINAM Manager.exe and connect USB. Check UNITY. The public bank shows Empty for all 19 slots. Each empty slot passes an attenuated flat signal at about -12 dB. Bypass can be louder.
+4. Open MINAM Manager.exe and connect USB. Check UNITY. The public bank shows Empty for all 19 slots. Empty slots use the IR controls. With both knobs fully clockwise, they pass a flat signal at about -12 dB. Bypass can be louder.
 
 Load a sound
 ------------
@@ -48,10 +48,23 @@ Tap for bypass. Hold for about a second to cycle A, B and C. Release between ban
 - B1–B8   Suggested full rigs. Use directly into a mixer or monitors.
 - C1–C3   Suggested cabinet IRs. Disable the upstream cabinet.
 
-One processor runs at a time. A and C do not run in series.
+One slot plays at a time. Controls follow the file type across all banks. Turn down the monitor before switching between a NAM model and a WAV cabinet.
 
-UNITY is the default. LEVEL and SIZE at maximum add 0 dB on top of each slot's saved trims. Reduce either knob to attenuate. Lower the monitor and center LEVEL before leaving UNITY.
-AUTO puts 0 dB input at the midpoint and allows up to +6 dB. SIZE at maximum still adds 0 dB.
+WAV cabinet IRs
+---------------
+
+LEVEL controls output volume. Fully clockwise adds 0 dB. Fully counterclockwise mutes the processed signal.
+SPACE adds room reflections. Fully clockwise is dry. Turn it left for more ambience and a longer decay. This room effect is specific to MINAM. A NAM capture of a speaker still uses the NAM controls.
+
+NAM models
+----------
+
+UNITY is the default. LEVEL adjusts input from -12 to 0 dB. SPACE controls output volume. Both knobs fully clockwise add 0 dB to the saved trims.
+AUTO puts 0 dB input at the midpoint and allows up to +6 dB. SPACE at maximum adds 0 dB. Lower the monitor and center LEVEL before leaving UNITY.
+
+Calibration
+-----------
+
 C4 Direct input, C5 Calibrated input, C6 Raw output, C7 Normalized output, C8 Calibrated output.
 Click a setting in the editor or stay on its selector position for about one second. These settings exit UNITY and save immediately. Missing references fall back to project levels. C7 may raise the volume. Select UNITY or AUTO below bank C to reset these overrides.
 

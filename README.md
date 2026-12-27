@@ -1,10 +1,10 @@
 # MINAM Manager
 
-**NUX MINI STUDIO NAM PLAYER** · 1.2.2 stable · T11 · Windows x64 · by NMSTR
+**NUX MINI STUDIO NAM PLAYER** · 1.3.0 stable · T12 · Windows x64 · by NMSTR
 
 Play one mono Neural Amp Modeler A2-Lite model or WAV cabinet IR at a time on a NUX Mini Studio NSS-3. Edit 19 slots over USB and preview changes before saving.
 
-[Download the Windows package](dist/MINAM-Manager-1.2.2-T11-win64.zip) · [Installation and controls](GUIDE.md) · [Checksums](SHA256SUMS.txt) · [Credits](CREDITS.md)
+[Download the Windows package](dist/MINAM-Manager-1.3.0-T12-win64.zip) · [Installation and controls](GUIDE.md) · [Checksums](SHA256SUMS.txt) · [Credits](CREDITS.md)
 
 ![MINAM Manager editor showing fictional slot names](images/minam-manager.png)
 
@@ -22,7 +22,14 @@ BANK A and BANK B each have eight free slots. All 19 slots accept compatible NAM
 
 C4–C8 select global calibration settings. Tap the footswitch for bypass. Hold it for about a second to change banks.
 
-**UNITY** is the default. Fully clockwise, LEVEL and SIZE add 0 dB to the saved input and output trims. Use **Auto level** on an imported sound to calculate its trim. There is no automatic volume control during playback.
+**UNITY** is the default. Start with both knobs fully clockwise and the monitor low. The loaded file sets the controls in any bank.
+
+| Sound | LEVEL | SPACE |
+| --- | --- | --- |
+| NAM | Input gain | Output volume |
+| WAV cabinet IR | Output volume | Room ambience. Fully clockwise is dry. Turn left for more room. |
+
+Use **Auto level** to calculate stored trims. Playback does not adjust gain automatically.
 
 ## Before installing
 
@@ -32,9 +39,9 @@ The public installer builds the image locally from your verified NUX 2.8 file. I
 
 ## Test coverage
 
-- On one physical NSS-3, T11 booted in UNITY and played all 19 populated slots through USB Live with no reported audio processing errors. Both controls reached their maximum reading.
-- The capture-free starter bank was tested in ARM emulation, including a C3 write, reboot, restore and second reboot. The public installer was tested offline. This starter bank has not been flashed to the test pedal.
-- The player confirmed normal playback at the default settings on the test pedal. Full physical knob travel was not measured. The renamed editor and installer passed offline tests.
+On one NSS-3, T12 booted in UNITY. MINAM Manager previewed all 19 populated slots over USB Live. The audio counters reported no errors across 80 readings. All slot identifiers matched after the test.
+
+The empty starter bank, bypass and knob curves passed ARM emulation. The public installer passed offline checks. The empty bank was not flashed to the test pedal. The room effect has not been evaluated by listening on this unit.
 
 ## Project
 
