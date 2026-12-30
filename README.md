@@ -1,37 +1,22 @@
-# MINAM Manager
+# MINAM
 
-**NUX MINI STUDIO NAM PLAYER** · T12 · by NMSTR
+**NUX Mini Studio NAM Player** for the NUX Mini Studio NSS-3 · Windows x64 · NMSTR
 
-Play one mono Neural Amp Modeler (NAM) A2-Lite model or WAV cabinet IR at a time on the NUX Mini Studio NSS-3. Arrange 19 sounds offline, preview them over USB and save them to the pedal.
+Play mono A2-Lite NAM models and cabinet IRs at 48 kHz. Edit sounds in MINAM Manager, preview them over USB and save them to the pedal.
 
-**[Download MINAM Manager 1.4.0 for Windows x64 (ZIP)](https://github.com/lmaser/MINAM/releases/download/v1.4.0/MINAM-Manager-1.4.0-win64.zip)** · [User guide](GUIDE.md) · [Release notes and ZIP checksum](https://github.com/lmaser/MINAM/releases/tag/v1.4.0)
+| Firmware | Download | What you get | Guide |
+| --- | --- | --- | --- |
+| T21 P2R5 · Pre-release | [Manager 1.2b RC1 + installer](https://github.com/lmaser/MINAM/releases/download/t21-p2r5-rc1/MINAM-T21-P2R5-Manager-1.2b-RC1-win64.zip) | 8 presets, two NAM models in series, reorderable effects and assignable knobs | [T21 guide](GUIDE.md) |
+| T12 · Stable | [Manager 1.4.0](https://github.com/lmaser/MINAM/releases/download/v1.4.0/MINAM-Manager-1.4.0-win64.zip) | 19 sounds, one NAM model or cabinet IR at a time | [T12 guide and installer](https://github.com/lmaser/MINAM/blob/v1.4.0/GUIDE.md) |
 
-**Already running T12?** Extract the editor and open `MINAM Manager.exe`. No firmware update is needed. For a stock NSS-3, read [Install T12](GUIDE.md#install-t12) before flashing.
+**Keep the editor matched to the firmware.** Installing T21 replaces all presets and settings. Back up your sounds first. The installer requires your own NUX 2.8 file and accepts only the tested bootloader identity.
 
-## Save and share
+## T21 signal chain
 
-| File | Contents | Where to save |
-| --- | --- | --- |
-| `.mnpreset` | One sound, name, type and gain trims | Right-click a slot |
-| `.mnbank` | One bank of 3 or 8 sounds | Click the bank header |
-| `.mnsetup` | All 19 slots, selection and global calibration | **File → Save setup** |
-| `.a2set` | Legacy project for Manager 1.3.0 | **File → Export legacy .a2set** |
+- Gate, Tight or Bloom compression, Green, Golden or Blue overdrive.
+- Two NAM slots, two five-band parametric EQs and one cabinet IR.
+- Chorus, vibrato or harmonic tremolo, delay up to 500 ms and Room, Hall, Plate or Spring reverb.
 
-Each new format stores the playable data. **Include original files** also embeds available `.nam`, `.namb` and `.wav` sources. Only share sounds you have permission to distribute.
+The ZIP starts you with eight empty slots. [Load your first model](GUIDE.md#first-sound) or [link two models](GUIDE.md#two-nam-models).
 
-The ZIP contains no models or IRs. The names below are examples.
-
-![MINAM Manager 1.4.0 showing the File menu button, three banks and calibration controls](images/minam-manager.png)
-
-## Pedal controls
-
-Tap the footswitch for bypass. Hold for about a second to change banks. Any sound fits in A1–A8, B1–B8 or C1–C3. C4–C8 select global calibration settings.
-
-| Sound | LEVEL | SPACE |
-| --- | --- | --- |
-| NAM | Input gain | Output volume |
-| WAV cabinet IR | Output volume | Fully clockwise is dry. Turn left to add room ambience. |
-
-**UNITY** is the default. Start with both knobs fully clockwise and the monitor low.
-
-MINAM is a free, independent, noncommercial project. [Credits](CREDITS.md) · [Third-party notices](NOTICE.txt) · [Repository checksums](SHA256SUMS.txt)
+[RC1 notes and checksum](https://github.com/lmaser/MINAM/releases/tag/t21-p2r5-rc1) · [Stable release](https://github.com/lmaser/MINAM/releases/tag/v1.4.0) · [Credits](CREDITS.md) · [Notices](NOTICE.txt)

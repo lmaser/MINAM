@@ -1,97 +1,54 @@
-# MINAM Manager 1.4.0
+# MINAM Manager 1.2b RC1
 
-NUX Mini Studio NSS-3 · T12 · Windows x64
+NUX Mini Studio NSS-3 · T21 P2R5 · Windows x64 · .NET Framework 4.8
 
-## Start here
+[Download T21 P2R5 and Manager](https://github.com/lmaser/MINAM/releases/download/t21-p2r5-rc1/MINAM-T21-P2R5-Manager-1.2b-RC1-win64.zip) · [Installation](#install-t21) · [Restore NUX 2.8](#restore-nux-28) · [T12 stable guide](https://github.com/lmaser/MINAM/blob/v1.4.0/GUIDE.md)
 
-1. Extract the [editor ZIP](https://github.com/lmaser/MINAM/releases/download/v1.4.0/MINAM-Manager-1.4.0-win64.zip) to a new writable folder on drive C. Keep `MonoDSP11.dll` beside `MINAM Manager.exe`.
-2. Run `MINAM Manager.exe`. You can edit offline. To use USB, connect one NSS-3 running T12 in normal mode. **Keep T12 installed when upgrading from Manager 1.3.0.**
-3. Choose **File → Open** to load an existing setup or `.a2set` project. For a stock pedal, see [Install T12](#install-t12).
+Extract the ZIP to a writable folder on drive C, such as `C:\MINAM`. Keep both applications, the analyzer DLL and the subfolders together. Manager works offline.
 
-## Load and edit sounds
+**Already running P2R5?** Open your saved setup in Manager. Reinstalling would erase the sounds on your pedal. Several T21 builds report USB 0132, so the USB version alone cannot identify P2R5.
 
-Drop a `.nam`, `.namb` or `.wav` file onto a slot, or select the slot and click **Load file**. NAM requires mono A2-Lite at 48 kHz. Manager converts cabinet WAVs to 1,024 mono taps at 48 kHz.
+## First sound
 
-- Press **F2** or double-click to rename. Drag one slot onto another to swap them.
-- Right-click to copy, paste or clear a slot. Press **Ctrl+Z** to undo.
-- Choose **Auto level** to calculate fixed gain trims, or adjust **IN** and **OUT** manually.
-- With the monitor low, click **Live** to preview over USB. **End Live** returns control to the physical selector. End Live before opening a package.
+1. Open `Projects/Empty.mnsetup` or your saved setup. The eight positions correspond to the pedal selector.
+2. Select a position and click **Load file**. Choose a mono A2-Lite NAM model at 48 kHz or a cabinet WAV. Manager converts cabinet IRs to 1,024 mono taps at 48 kHz.
+3. Edit the block order and settings in **Chain**. Click the reverb name to cycle through Room, Hall, Plate and Spring. Run **Auto level** after changing the chain.
+4. With the monitor low, connect the pedal in normal mode. Click **Live** to preview. **End Live** returns to the physical selector.
+5. Click **Save** for a local setup. Choose **Save to pedal** to write the listed changes to hardware. Keep power and USB connected until verification finishes.
 
-## Presets, banks and setups
+## Two NAM models
 
-Use **File → Open** (**Ctrl+O**) or drop a package on its destination. Opening a file changes the editor only.
+Save two separate NAM models to different positions on the pedal. Disconnect USB and 9 V for 10 seconds, then connect 9 V without pressing the footswitch. Wait five seconds before connecting USB. The startup check enables eligible pairs.
 
-| Format | Save | Load |
-| --- | --- | --- |
-| Preset `.mnpreset` | Right-click a slot → **Save preset** | Right-click the destination → **Load preset**. The sound, name, type and gain trims move together. |
-| Bank `.mnbank` | Click the bank header → **Export bank** | Click the destination header → **Import bank**. Global calibration stays unchanged. |
-| Setup `.mnsetup` | **File → Save setup** (**Ctrl+S**) | Restores all 19 slots in order, including empty slots, the editor selection and global calibration. Physical knob positions and bypass are excluded. |
-| Legacy `.a2set` | **File → Export legacy .a2set** | Opens projects from 1.3.0. Names and trims are preserved. Global calibration and original files are omitted. |
+In the first preset’s chain, select the second slot as **NAM B**. For example, put a drive model in 01 and an amp model in 02. Set NAM B in 01 to use 02 and place it after NAM A. Only the model from 02 is used. Replacing it changes the sound of 01.
 
-Banks A and B each hold eight sounds. When importing eight sounds into C, choose three for C1–C3. A three-sound bank replaces only the first three slots in A or B. You can use NAM or WAV in any sound slot.
+## Pedal controls
 
-**Ctrl+N** starts an empty setup. **Ctrl+Shift+S** saves a new copy. At startup, the last automatic session takes priority. If there is no previous session and `Projects` contains a single `.mnsetup`, Manager opens it.
+Turn the selector to choose 01–08. Tap the footswitch for bypass. Empty slots pass a flat signal about 12 dB below unity. Bypass can be louder.
 
-### Include original files
+With **UNITY**, fully clockwise LEVEL and SIZE add 0 dB input and output gain. A custom assignment under **Chain → Knobs** overrides the default for that preset.
 
-All three new formats work without access to the source files. **Include original files** adds the available `.nam`, `.namb` and `.wav` files. The checkbox shows how many are available. It starts unchecked for a new copy. **Save** keeps the current setup's choice.
+## Save and share
 
-Right-click a slot and choose **Attach original** to add a matching source without changing the sound. Use **Save original** to extract it. Each original can be up to 8 MiB. The package limit is 160 MiB.
-
-Even with the checkbox off, the package contains playable sound data. Check redistribution rights before sharing.
-
-## Save to the pedal
-
-1. Save a local `.mnsetup` first. USB reads slot identifiers and cannot recover the stored sounds or their names.
-2. Connect USB and check the pending slots. Click the selected slot's **Include** or **Exclude** label to change the selection.
-3. Lower the monitor. Click **Save to pedal** and review the confirmation. Audio pauses while Manager writes and verifies the changes. Keep power and USB connected.
-4. If the setup has a pending calibration change, Manager applies it after the sounds. When no change is pending, clicking a calibration control while connected saves it immediately.
-
-## Play
-
-Tap the footswitch for bypass. Hold for about a second to cycle A, B and C. Release between bank changes. Only one sound plays at a time. Lower the monitor before switching between NAM and WAV.
-
-| Sound | LEVEL | SPACE |
-| --- | --- | --- |
-| NAM in UNITY (default) | −12 to 0 dB input | Output volume |
-| NAM in AUTO | 0 dB at midpoint, up to +6 dB | Output volume |
-| WAV cabinet IR | Output volume, mute to 0 dB | Dry fully clockwise. Turn left for more room and a longer decay. |
-
-In **UNITY**, both knobs fully clockwise add 0 dB to the saved NAM trims. A speaker model in NAM format still uses the NAM controls. **AUTO** changes the input range. **Auto level** sets trims for one sound.
-
-### Calibration
-
-Lower the monitor and center LEVEL before leaving UNITY. Hold the selector on a setting for about one second to save it on the pedal.
-
-| Position | Setting |
+| File | Contents |
 | --- | --- |
-| C4 | Direct input |
-| C5 | Calibrated input |
-| C6 | Raw output |
-| C7 | Normalized output. Volume may increase. |
-| C8 | Calibrated output |
+| `.mnpreset` | One unlinked sound |
+| `.mnbank` | Eight slots and their NAM links |
+| `.mnsetup` | The bank, selected position and calibration |
 
-Missing calibration references fall back to project levels. Select **UNITY** or **AUTO** below bank C to reset these overrides.
+Use a bank or setup for linked presets. **Include original files** adds available sources. Playable data remains embedded even with this option off. Share only sounds you have permission to distribute.
 
-## Install T12
+## Install T21
 
-**Only for an NSS-3 that needs T12.** This unofficial firmware replaces all presets and settings. A failed update can leave the pedal unusable. Recovery requires a working USB bootloader. Back up your projects and original files, use stable power and mute downstream equipment.
+**This unofficial firmware replaces all presets and settings.** Back up your projects and original files. A failed transfer can leave the pedal unusable. Recovery requires a working USB bootloader.
 
-1. Extract the [T12 installer package from v1.3.0](https://github.com/lmaser/MINAM/releases/download/v1.3.0/MINAM-Manager-1.3.0-T12-win64.zip) to a separate folder. Use `MINAM USB.exe` from that folder for installation and recovery. Keep using Manager 1.4.0 for editing.
-2. Place your original `ministudio_2.8.bin` from [NUX support](https://nuxaudio.com/product/ministudio/) or your backup beside `MINAM USB.exe`. The installer verifies the file before use.
+1. Close all editors. Mute downstream audio and use a stable 9 V supply.
+2. Put your original `ministudio_2.8.bin` in the `Recovery 2.8` folder. Use a matching [NUX Mini Studio](https://nuxaudio.com/product/ministudio/) download or your backup. The required SHA-256 is `3062f235d8cb3638ea8d2a347dc9830ecafe79f2d64931f321b6cc4b80f3ecec`.
+3. Disconnect USB and 9 V for 10 seconds. Connect USB, hold the footswitch while connecting 9 V, then release it after a few seconds.
+4. In Windows Device Manager, find the USB parent device with `VID_9527` and `PID_C157`. Under **Properties → Details → Device instance path**, copy the last ten digits into a single line in `device.txt` beside `MINAM USB.exe`. Keep this file private. The installer accepts only the tested bootloader identity. Stop if the check fails.
+5. Open **MINAM USB**. Select **MINAM T21 P2R5** and click **Check USB**. Tick **Replace firmware, presets and settings**, select **Install MINAM T21 P2R5** and confirm. Leave both cables connected until the transfer finishes.
+6. Close the installer. Disconnect both cables for 10 seconds. Connect 9 V without pressing the footswitch. Wait five seconds, connect USB and open Manager.
 
-   Required SHA-256 `3062f235d8cb3638ea8d2a347dc9830ecafe79f2d64931f321b6cc4b80f3ecec`
+## Restore NUX 2.8
 
-3. Close all editors. Disconnect USB and 9 V for 10 seconds. Connect USB, hold the footswitch while connecting 9 V, then release it.
-4. In Windows Device Manager, select the USB parent device. Open **Properties → Details → Device instance path**. Check for `VID_9527` and `PID_C157`.
-5. Save the final ten digits of that path as one line in `device.txt` beside `MINAM USB.exe`. Keep this file private. The installer accepts only the tested bootloader identity.
-6. Open **MINAM USB**, choose **MINAM T12** and click **Check USB**. Stop if verification fails. Confirm the installation and keep both cables connected until the transfer finishes.
-7. Disconnect both cables for 10 seconds. Connect 9 V without pressing the footswitch, then USB. Open Manager 1.4.0 and check **UNITY**. A fresh T12 installation has 19 empty slots. At maximum knob settings, empty slots pass a flat signal around −12 dB. Bypass can be louder.
-
-### Restore NUX 2.8
-
-If the bootloader responds, repeat the update procedure with **NUX 2.8** selected in MINAM USB. Recovery overwrites presets and settings. If the bootloader is unavailable, contact NUX support.
-
-## Verification
-
-Manager 1.4.0 passed offline file and session tests. Calibration transfers were simulated. T12 was previously tested on one NSS-3 with 19 populated slots. The empty bank was tested in emulation.
+Restoring erases MINAM settings and presets. Repeat installation steps 1–4. In **MINAM USB**, choose **NUX 2.8** and click **Check USB**. Tick **Replace firmware, presets and settings** and choose **Restore NUX 2.8**. Confirm and wait for completion. Restart as in step 6 with Manager closed. If the bootloader is unavailable, contact NUX support.
