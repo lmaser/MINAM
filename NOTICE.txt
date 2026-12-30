@@ -1,5 +1,4 @@
-MINAM Manager by NMSTR. Free community distribution.
-The upstream notices below also describe test assets that are absent from this package.
+MINAM Manager includes no captures. The following upstream notice describes the original project.
 
 MIT License
 
