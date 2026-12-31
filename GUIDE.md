@@ -15,7 +15,7 @@ NUX Mini Studio NSS-3 · Windows x64 · .NET Framework 4.8
 **Installation erases all presets and settings.** MINAM USB checks the tested bootloader identity, including the ten-digit serial. A matching model name and USB ID alone do not guarantee compatibility. An interrupted update can leave the pedal unusable. Recovery requires a working bootloader.
 
 1. Save your setup and original sound files. Close all editors. Mute downstream audio and use a stable 9 V supply.
-2. Put your original `ministudio_2.8.bin` in the `Recovery 2.8` folder. Use a matching [NUX Mini Studio](https://nuxaudio.com/product/ministudio/) download or your own backup. The required SHA-256 is `3062f235d8cb3638ea8d2a347dc9830ecafe79f2d64931f321b6cc4b80f3ecec`.
+2. Put your original `ministudio_2.8.bin` in the `Recovery 2.8` folder. Use your own backup or obtain Mini Studio firmware 2.8 directly from NUX. Verify the file before installing. The required SHA-256 is `3062f235d8cb3638ea8d2a347dc9830ecafe79f2d64931f321b6cc4b80f3ecec`.
 3. Disconnect USB and 9 V for 10 seconds. Connect USB, hold the footswitch while connecting 9 V and release it after a few seconds.
 4. In Windows Device Manager, find the USB parent device with `VID_9527` and `PID_C157`. Under **Properties → Details → Device instance path**, copy the last ten digits into a single line in `device.txt` beside `MINAM USB.exe`. Keep that file private. If the ID is different or the installer rejects it, stop.
 5. Open **MINAM USB**. Choose **MINAM T24** and **Check USB**. Check **Replace firmware, presets and settings**, select **Install MINAM T24** and confirm. Leave power and USB connected until the transfer finishes. Never send the payload directly to the pedal.
